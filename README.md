@@ -4,12 +4,13 @@
 
 **An end-to-end analytics project that turns 180K+ global order records into insights on sales, customers, product demand and delivery performance, using Python, Plotly and Power BI.**
 
-![Python](https://img.shields.io/badge/Python-Google%20Colab-3776AB?logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-Data%20Cleaning-150458?logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-Feature%20Engineering-013243?logo=numpy&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?logo=microsoftexcel&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Plotly-15%20Interactive%20Charts-3F4F75?logo=plotly&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-3--Page%20Report-F2C811?logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-Data%20Inspection-217346?logo=microsoftexcel&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-Data%20Hosting-181717?logo=github&logoColor=white)
 
 </div>
@@ -21,6 +22,7 @@
 - [Project Overview](#-project-overview)
 - [Key Metrics & Findings](#-key-metrics--findings)
 - [Dashboard Pages & Interactivity](#️-dashboard-pages--interactivity)
+- [Languages & Tools](#-languages--tools)
 - [Tools & Workflow](#️-tools--workflow)
 - [Data Cleaning & Feature Engineering](#-data-cleaning--feature-engineering)
 - [Recommendations](#-recommendations)
@@ -120,6 +122,28 @@ The Power BI report has **three pages** built on a single cleaned table (`DataCo
 | 🚚 **Delivery** (5) | Late-rate world map · scheduled vs actual lead time (dumbbell) · delivery status mix (100% stacked bar) · delay spread and outliers (box plot) · late rate by country × shipping mode (heatmap) |
 | 🧠 **Customer** (5) | Segment order volume (clustered bar) · payment preferences (heatmap) · repeat frequency vs order value (bubble scatter) · average discount rate (lollipop) · spend distribution (violin) |
 | 📦 **Product & Sales** (5) | Net sales world map · category demand by country (heatmap) · net sales vs profit (grouped bar) · yearly net sales trend (multi-line) · Market → Country → Category treemap |
+
+---
+
+## 🧰 Languages & Tools
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter%20Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+
+</div>
+
+| Category | Details |
+|---|---|
+| 🐍 **Language** | Python (Pandas, NumPy, Plotly, deep-translator) |
+| 📓 **Notebook** | Jupyter-format notebook run in Google Colab |
+| ⚡ **BI & Query** | Power BI, Power Query, DAX |
+| 📗 **Spreadsheet** | Excel (CSV inspection and pivot-table summaries) |
+| 🐙 **Hosting** | GitHub (raw and cleaned datasets) |
 
 ---
 
